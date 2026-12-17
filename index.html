@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nubank</title>
+    <style>
+        *{ box-sizing: border-box; margin: 0; padding: 0;}
+        body{
+            font-family: system-ui, -apple-system, "segoe UI", sans-serif;
+            background: #8e10e2;
+            min-height: 100vh;
+            display: flex;align-items: center; justify-content: center;
+            padding: 24px;
+        }
+        .card {
+            background: #fff;
+            width: 100%; max-width: 380px;
+            border-radius: 24px;
+            padding: 32px 24px;
+            
+        }
+        .logo{ 
+            width: 15px; height: 15px; border-radius: 12px;
+            background: #820ad1; margin:  0 auto 20px; font-size: small;
+            img{ height: 50px; position:absolute; top: 270px; left: 930px;} 
+        }
+        
+        
+        h1{ font-size: 20px; text-align: center; margin-bottom: 6px; color: #111;}
+        p.sub{ font-size: 14 px; text-align: center; color: #666; margin-bottom: 24px;}
+            label {display: block; font-size: 13px; color: #444; margin-bottom: 6px;}
+            input{
+                width: 100%; padding: 14px;
+                border: 1px solid #ddd; border-radius: 10x;
+                font-size: 16px; margin-bottom: 16px;
+            }
+            input:focus { outline: 2px solid #820ad1; border-color: transparent;}
+            button {
+                width: 100%; padding: 15px;
+                background: #820ad1; color: #fff;
+                border: none; border-radius: 10px;
+                font-size: 16px; font-weight: 600; cursor: pointer;
+            }
+            button:hover { background: #6b08ab; }
+            .link { display: block; text-align: center; margin-top: 18px; font-size: 14px; color: #820ad1; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <form class="card" onsubmit="event.preventDefault(); alert('Login simulado');">
+        <div class="logo"> <img src="nubank-95.png"> </div>
+        <h1>Bem-vindo de volta ao nubank</h1>
+        <p class="sub">Entre com seu CPF e senha</p>
+
+        <label class="label1" for="cpf">CPF</label>
+        <input class="input1" id="cpf" type="text" inputmode="numeric" placeholder="000.000.000-00" required> <br>
+
+        <label class="label2" for="senha">Senha</label>
+        <input class="input2" id="senha" type="password" placeholder="°°°°°°" required>
+
+        <button class="button1"type="submit">Entrar</button>
+        <a class="link" href="#">Esqueci minha senha</a>
+    </form>
+</body>
+        </html>
